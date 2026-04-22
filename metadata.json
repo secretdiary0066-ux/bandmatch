@@ -1,0 +1,6 @@
+{
+  "name": "밴드매치 (BandMatch)",
+  "description": "사용자의 취향과 감정에 맞춰 딱 맞는 밴드와 플레이리스트를 추천해주고, 공연 일정까지 알려주는 활기찬 음악 추천 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
